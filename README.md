@@ -75,6 +75,14 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS)
 
 ---
 
+## 🔎 Glama MCP Server Listing
+
+Browse `@jaydb/mcp`'s tools, check its quality score, or test it online with MCP Inspector on **[Glama](https://glama.ai/mcp/servers/jaydb-cloud/jaydb-mcp)**:
+
+[![jaydb-cloud/jaydb-mcp MCP server](https://glama.ai/mcp/servers/jaydb-cloud/jaydb-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jaydb-cloud/jaydb-mcp)
+
+---
+
 ## 📄 License
 
 MIT © [JayDB](https://jaydb.com)
