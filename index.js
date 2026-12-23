@@ -44,7 +44,8 @@ function resolveUrl(baseUrl, namespace, key, isList = false, query = '') {
   const cleanKey = (key || '').replace(/^\/+/, '');
 
   // Detect mode based on URL or explicit namespace
-  const isCloud = !base.includes('localhost') || base.includes('jaydb.com') || namespace !== undefined;
+  const isLoopback = /^https?:\/\/(localhost|127\.0\.0\.1|\[::1\])(:|\/|$)/i.test(base);
+  const isCloud = (!isLoopback || base.includes('jaydb.com')) || namespace !== undefined;
 
   if (isCloud) {
     if (isList) {
